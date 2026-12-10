@@ -1,21 +1,20 @@
-MIT License
+DUAL-SCOPE LICENSE — DUNGEON HERO 3D (MESHY Z-AXIS AWARDS SHOWCASE)
+====================================================================
 
-Copyright (c) 2026 TheLuxuryLord
+1. Proprietary 3D Models, Textures, Rigs & Game Assets (ALL RIGHTS RESERVED)
+----------------------------------------------------------------------------
+Copyright (c) 2026 Gyeongryeol Yang / The Luxury Lord (TLL HOUSE). All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+All 3D asset files (`*.glb`, `*.gltf`, `*.fbx`, `*.obj`, `*.zip`), character meshes
+(including Kael Hero, Boss Ember Archmage, weapons, armor, animations), renders, and
+audio/video assets in this repository are proprietary commercial intellectual property
+of The Luxury Lord (TLL HOUSE) from the commercial WebGL title Dungeon Hero 3D
+(`https://dghero.tllhouse.com/`). They are made viewable SOLELY for non-commercial
+jury evaluation in the Meshy Z-Axis Awards. No license is granted to copy, redistribute,
+resell, train models on, or extract these 3D assets for third-party projects.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. WebGL Inspector Viewer Wrapper Code (`index.html` / UI Harness Only — MIT)
+-----------------------------------------------------------------------------
+Permission is hereby granted, free of charge, to use the minimal HTML/JS viewer
+harness code (excluding all 3D `.glb`/`.zip` assets and brand artwork above) under
+the standard MIT License terms, provided the above copyright notice is preserved.
